@@ -3,7 +3,7 @@
 Built for UCSD CSE 190: Generative AI and Programming (Spring 2026).
 
 ## Project Description
-This is a web-based receipt scanning and expense tracking application that uses Claude AI to extract structured data from receipt images. Users can upload receipt photos, review and correct the extracted information, and track spending over time. The app learns from user corrections — every edit improves future extractions by injecting correction rules into Claude's prompts.
+This is a web-based receipt scanning and expense tracking application that uses Claude AI to extract structured data from receipt images. Users can upload receipt photos, review and correct the extracted information, and track spending over time. The app learns from user corrections, every edit improves future extractions by injecting correction rules into Claude's prompts.
 
 This project is built with Next.js, TypeScript, Tailwind CSS, Prisma, SQLite, and the Anthropic API.
 
